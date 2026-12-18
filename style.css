@@ -1,0 +1,465 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+.heade {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+nav{
+    background-color: black;
+    color: orange;
+    padding: 15px;
+    justify-content: center;
+    
+
+
+}
+nav  :visited{
+    color: orange;
+    text-decoration: none;
+
+}
+nav ul li a,
+nav ul li a:visited,
+nav ul li a:hover,
+nav ul li a:active {
+    text-decoration: none;
+}
+li,h1,ul {
+    display: inline;
+    
+}
+ul {
+    margin-left: 40%;
+    cursor: pointer;
+    
+    
+}
+li a:hover {
+    color: white;
+    
+}
+
+li {
+    margin-right: 10px;
+    font-size: 20px;
+}
+body {
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.hero-home{
+margin-left: 90px;
+width: 40%;
+margin-top: 5rem;
+padding-bottom: 40px;
+
+h3 {
+    color: white;
+    margin-top: 100px;
+    font-size: 20px;
+}
+h2{
+    color: white;
+    font-size: 40px;
+    padding-bottom: 10px;
+}
+h1{
+    color: white;
+    font-size: 70px;
+    padding-bottom: 10px;
+    
+    
+}
+p {
+    color: orange;
+    font-size:20px ;
+    padding-bottom: 30px;
+}
+}
+.button-group {
+    gap: 20px;
+    display: flex;
+}
+.btn {
+    text-decoration: none;
+    gap: 20px;
+    border: 2px;
+    border-radius: 10px;
+    border-color: orangered;
+    border-style: solid;
+    font-size: 1.5rem;
+    padding: 20px;
+    background-color: orange;
+    color: black;
+}
+.btn:hover, stars {
+    transform: translateY(-5px);
+    filter: drop-shadow( 0 0  10px white) ;
+
+}
+
+img {
+    width: 400px;
+clip-path: circle();
+text-align: center;
+margin-left: 200px;
+margin-top: 10rem;
+object-fit: cover;
+position: relative;
+ z-index: 1;
+  transition: transform 1s ease-in-out;
+ 
+}
+img:hover{
+    transform: translateX(100px);
+    
+
+    
+}
+.hero {
+    display: flex;
+    position: relative;
+     z-index: 1;
+    
+}
+.zero  > h1 {
+    display: block;
+    text-align: center;
+    color: orange;
+    margin-top: 10rem;
+    
+    
+    
+}
+
+.zero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    
+}
+.zero-about {
+    border: 2px;
+    border-color: orangered;
+    border-radius: 10px;
+    border-style: solid;
+    margin-top: 3rem;
+    margin-left: 3rem;
+    
+    
+    p {
+        color: white;
+        width: 95%;
+        font-size: 27px;
+        padding-top: 30px;
+        
+        
+        
+        
+        padding-left: 20px;
+        border-radius: 1rem;
+        padding-bottom: 6rem;
+    }
+}
+.zero-box {
+ display: grid;
+        grid-template-columns:1fr  1fr;
+
+padding: 40px;
+   border: 2px;
+   border-color:orangered;
+   border-style: solid;
+   border-radius: 10px;
+   gap: 2rem;
+   margin-top: 60px;
+   margin-left: 2rem;
+   margin-right: 3rem;
+      
+}  
+    
+
+.zero-box1 {
+ padding: 20px;
+ border-radius: 5px;
+ text-align: center;
+ border: 1px solid;
+ border-color: orange;
+
+    h2 {
+        color: white;
+        
+    }
+    p{
+        color: white;
+               
+            
+    } }
+.edu > h1 {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: orange;
+    margin-top: 100px;
+    
+}
+.edu-container {
+   display: flex; 
+    padding: 20px;
+    margin-left: 20px;
+}
+.edu-college {
+    padding: 50px;
+    margin-left: 30px;
+    border: 2px;
+    border-radius: 10px;
+    border-color: orange;
+    border-style: solid;
+    margin-top: 50px;
+    h1{
+        color: orange;
+        padding-bottom: 50px;
+    }
+    h2, p {
+        color: white;
+        padding-top: 20px;
+    }
+    p {
+        font-size: 20px;
+    }
+}
+   .edu-school {
+    padding: 50px;
+    margin-left: 20rem;
+     border: 2px;
+    border-radius: 10px;
+    border-color: orange;
+    border-style: solid;
+    margin-top: 50px;
+
+
+    
+
+    h1{
+        color: orange;
+        
+        
+
+    }
+    h2, p {
+color: white;
+padding-top: 20px;
+    }
+    p {
+        font-size: 20px;
+    }
+   } 
+  .ski > h1{
+    display: block;
+    text-align: center;
+    color: orange;
+    margin-bottom: 10rem;
+    margin-top: 10rem;
+    
+  }  
+.ski-skills {
+    display: flex;
+    color: white;
+    gap: 75px;
+    text-align: center;
+    margin-left: 5rem;
+    margin-right: 5rem;
+     
+    h1 {
+         border: 2px;
+    border-radius: 10px;
+    border-color: orange;
+    border-style: solid;
+    padding: 2rem;
+    padding-left: 50px;
+    padding-right: 50px;
+    }
+    h1:hover {
+    transform: translateY(-10px);
+    }
+    
+}
+.pro > h1 {
+    display: block;
+    text-align: center;
+    color: orange;
+    margin-top: 10rem;
+} 
+.pro-container {
+margin-left: 5rem;
+margin-top: 10rem;
+margin-right: 5rem;
+
+         border: 2px;
+    border-radius: 10px;
+    border-color: orange;
+    border-style: solid;
+    padding: 50px;
+
+    h1 {
+        color: orange;
+    }
+    p {
+        color: white;
+        font-size: 30px;
+        margin-bottom: 10px;
+
+    }
+span {
+    color: white;
+    font-size: 25px;
+    row-gap: 50px;
+         border: 2px;
+    border-radius: 10px;
+    border-color: orangered;
+    border-style: solid;
+    padding: 5px;
+    
+
+    }
+}
+.pro-project1 {
+    margin-bottom: 5rem;
+}
+.con > h1 {
+    text-align: center;
+    color: orange;
+    margin-top: 10rem;
+    display: block;margin-bottom: 5rem;
+
+}   
+.contact-info {
+    text-align: center;
+    font-size: 30px;
+    margin-top:0;
+         border: 2px;
+    border-radius: 10px;
+    border-color: orange;
+    border-style: solid;
+    margin-left: 3rem;
+    margin-right: 3rem;
+    padding-top:0 ;
+   p {
+    color: white;
+padding: 20px;
+margin: 5px;
+    
+   }
+}
+.fa-whatsapp {
+    color: green;
+}
+.fa-linkedin {
+    color: blue;
+
+}
+.contact-info img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    padding: 0px;
+    margin: 0px;
+
+}
+.contact-form {
+    border: 2px;
+    border-color: orange;
+    border-radius: 10px;
+    border-style: solid;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    h2 {
+        color: orange;
+        text-align: center;
+        font-size: 30px;
+    }
+    form {
+        display: flex;
+        flex-direction: column;
+        
+        gap: 20px;
+    }
+    input, textarea {
+        border: 2px;
+        border-radius: 10px;
+        border-color: black;
+        border-style: solid;
+        padding: 20px;
+        margin-right: 20px;
+        padding-left:10px ;
+        padding-right: 5rem;
+        font-size: 20px;
+    }
+    button {
+        padding: 20px;
+        padding-right: 10px;
+        font-size: 20px;
+        border: 2px;
+        border-radius: 10px;
+        border-style: solid;
+        border-color: black;
+        background-color: orange;
+    }
+    button:hover{
+       cursor: pointer; 
+        transform: translateY(-5px);
+    filter: drop-shadow( 0 0  10px white) ;
+
+    }
+}
+.con-contact {
+    display: flex;
+    
+
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+section {
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 40px 20px;
+}
+@media screen and (max-width: 768px) {
+
+    .con-contact,
+    .zero-container {
+        flex-direction: column;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    section {
+        padding: 25px 15px;
+    }
+}
